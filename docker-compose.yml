@@ -1,2 +1,16 @@
 services:
+  db:
+    image: postgres:16
+    container_name: techos-db
+    environment:
+      POSTGRES_DB: techos
+      POSTGRES_USER: techos
+      POSTGRES_PASSWORD: techos
+    ports:
+      - "5433:5432"
+    volumes:
+      - techos-data:/var/lib/postgresql/data
+
+volumes:
+  techos-data:
   
