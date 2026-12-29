@@ -1,6 +1,5 @@
-package com.david.techos.model;
+package com.david.techos.controller;
 
-import com.david.techos.controller.ClienteController;
 import com.david.techos.exception.NaoEncontradoException;
 import com.david.techos.model.Cliente;
 import com.david.techos.service.ClienteService;
